@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b5d5cb" stroke-opacity=".18"/></pattern>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#224b49"/><stop offset="1" stop-color="#406e63"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h600v240H0z"/><path fill="url(#grid)" d="M0 0h600v240H0z"/>
+  <circle cx="468" cy="49" r="28" fill="#a9c88c" opacity=".8"/>
+  <path d="M0 168q30-9 60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0v72H0z" fill="#163d3c"/>
+  <g fill="none" stroke="#a6c7b7" stroke-width="3" stroke-linejoin="round">
+    <path d="M350 157V61h10v96m-6-95 76 24h-73m73 0v36m-70-59 56 23m-57 15 56-15"/>
+    <path d="M460 163V85h8v78m-4-76 75 17h-72m72 0v28m-70-44 53 16"/>
+  </g>
+  <path d="M60 141h244l-23 26H93z" fill="#d3e5c8"/>
+  <path d="M81 138v-29h36v29m-29-30v-12h18v12" fill="#9fb9a3"/>
+  <g fill="#abc87d"><path d="M124 118h34v19h-34zM162 118h34v19h-34zM200 118h34v19h-34zM238 118h34v19h-34z"/></g>
+  <g fill="#e4b577"><path d="M144 96h34v19h-34zM182 96h34v19h-34zM220 96h34v19h-34z"/></g>
+  <g fill="none" stroke="#8db5a6" stroke-width="2"><path d="M24 188h152m20 0h87m-225 15h105m24 0h135m18-23h225m-194 19h179m-88 16h114"/></g>
+  <text x="24" y="31" fill="#dcebd6" font-family="monospace" font-size="11" letter-spacing="2">OCEANSTEEL / LOGISTICS</text>
+</svg>
